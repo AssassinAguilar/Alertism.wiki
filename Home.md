@@ -1,4 +1,4 @@
-<p align="center"><img src="https://cdn.jsdelivr.net/gh/AssassinAguilar/Alertism/favicon.ico" alt="Logo"></p>
+<p align="center"><img src="https://cdn.jsdelivr.net/gh/AssassinAguilar/Alertism/favicon.ico" alt="Logo" height="150" width="150"></p>
 
 # Introduction
 
